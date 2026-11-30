@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="es" style="scroll-behavior: auto;">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta
+      name="description"
+      content="Contáctanos para conocer nuestros servicios de atención integral a personas mayores. Hogar Sagrada Familia en Bogotá. Teléfonos, dirección y formulario de contacto. Más de 35 años de experiencia."
+    />
+    <meta name="author" content="Hogar Sagrada Familia Bogotá" />
+    <meta
+      name="google-site-verification"
+      content="By2rZWaZLf2Xuovgjv8kXofCQCemTecMpjyTbD8kAHU"
+    />
+    <meta name="robots" content="index,follow" />
+
+    <title>Contacto - Hogar Sagrada Familia en Bogotá</title>
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Contacto - Hogar Sagrada Familia en Bogotá"
+    />
+    <meta
+      property="og:description"
+      content="Escríbenos o llámanos para recibir información sobre nuestros servicios de atención integral a personas mayores en Bogotá."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://www.hogarsagradafamilia.org/contacto.html"
+    />
+    <meta
+      property="og:image"
+      content="https://www.hogarsagradafamilia.org/assets/img/servicios.jpg"
+    />
+    <meta property="og:locale" content="es_CO" />
+
+    <!-- Canonical -->
+    <link
+      rel="canonical"
+      href="https://www.hogarsagradafamilia.org/contacto.html"
+    />
+
+    <!-- Favicon-->
+    <link
+      rel="icon"
+      sizes="192x192"
+      href="assets/icon.png"
+      type="image/png"
+    />
+
+    <!-- Preconnect para mejorar tiempos de carga -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://use.typekit.net" crossorigin />
+
+    <!-- Bootstrap Icons-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Core theme CSS minificado (includes Bootstrap) -->
+    <link href="css/styles.min.css" rel="stylesheet" />
+
+    <!-- WhatsApp Icon -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <!-- Tipografía Typekit -->
+    <link rel="stylesheet" href="https://use.typekit.net/oov2wcw.css" />
+
+    <style>
+      .contact-hero-bg {
+        background: linear-gradient(155deg, #d7e4f2 0%, #8fb1d4 45%, #3c6997 100%);
+        min-height: calc(100vh - 76px);
+        padding-top: 110px;
+        padding-bottom: 60px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .contact-hero-bg::before,
+      .contact-hero-bg::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        pointer-events: none;
+        border: 1.5px solid rgba(255, 255, 255, 0.28);
+      }
+
+      .contact-hero-bg::before {
+        width: 900px;
+        height: 900px;
+        bottom: -460px;
+        left: -220px;
+      }
+
+      .contact-hero-bg::after {
+        width: 720px;
+        height: 720px;
+        top: -260px;
+        right: -220px;
+      }
+
+      .contact-card {
+        position: relative;
+        z-index: 1;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(43, 72, 127, 0.12);
+        border-radius: 12px;
+        box-shadow: 0 18px 45px rgba(20, 44, 82, 0.16);
+        overflow: hidden;
+      }
+
+      .contact-card-accent {
+        height: 6px;
+        background: linear-gradient(90deg, #2b487f 0%, #3d6cb9 100%);
+      }
+
+      .contact-card-header {
+        padding: 2rem 2.25rem 1.25rem;
+        border-bottom: 1px solid #e9eff6;
+      }
+
+      .contact-card-title {
+        color: #1f3661;
+        font-weight: 700;
+        font-size: 1.75rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .contact-card-subtitle {
+        color: #4a5a70;
+        font-size: 0.98rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .required-note {
+        color: #b02a37;
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 0;
+      }
+
+      .contact-card-body {
+        padding: 1.75rem 2.25rem 2.25rem;
+      }
+
+      .form-label-custom {
+        color: #1f3661;
+        font-weight: 700;
+        font-size: 0.9rem;
+        letter-spacing: 0.02em;
+        margin-bottom: 0.45rem;
+      }
+
+      .form-label-custom .required-asterisk {
+        color: #b02a37;
+      }
+
+      .contact-card .form-control {
+        border: 1px solid #cfd9e6;
+        border-radius: 8px;
+        padding: 0.65rem 0.9rem;
+        font-size: 0.96rem;
+        color: #212529;
+        background-color: #ffffff;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .contact-card .form-control:focus {
+        border-color: #2b487f;
+        box-shadow: 0 0 0 0.2rem rgba(43, 72, 127, 0.18);
+      }
+
+      .consent-box {
+        background-color: #f6f9fc;
+        border: 1px solid #dce6f2;
+        border-radius: 8px;
+        padding: 1rem 1.15rem;
+      }
+
+      .consent-helper {
+        font-size: 0.85rem;
+        color: #526277;
+        margin-bottom: 0.65rem;
+      }
+
+      .consent-helper a {
+        color: #2b487f;
+        font-weight: 600;
+        text-decoration: underline;
+      }
+
+      .consent-box .form-check-input {
+        width: 1.15em;
+        height: 1.15em;
+        margin-top: 0.2em;
+        border-color: #8aa0bc;
+        cursor: pointer;
+      }
+
+      .consent-box .form-check-input:checked {
+        background-color: #2b487f;
+        border-color: #2b487f;
+      }
+
+      .consent-box .form-check-label {
+        font-size: 0.9rem;
+        color: #2c3a4b;
+        line-height: 1.45;
+        cursor: pointer;
+      }
+
+      .btn-hsf-submit {
+        background-color: #2b487f;
+        border-color: #2b487f;
+        color: #ffffff;
+        font-weight: 700;
+        padding: 0.72rem 2rem;
+        border-radius: 8px;
+        font-size: 1rem;
+        transition: background-color 0.2s ease, transform 0.15s ease;
+      }
+
+      .btn-hsf-submit:hover,
+      .btn-hsf-submit:focus {
+        background-color: #203763;
+        border-color: #203763;
+        color: #ffffff;
+      }
+
+      .btn-hsf-submit:disabled {
+        background-color: #6c83ad;
+        border-color: #6c83ad;
+        cursor: not-allowed;
+      }
+
+      @media (max-width: 576px) {
+        .contact-hero-bg {
+          padding-top: 95px;
+          padding-bottom: 40px;
+        }
+        .contact-card-header {
+          padding: 1.5rem 1.25rem 1rem;
+        }
+        .contact-card-body {
+          padding: 1.25rem;
+        }
+        .contact-card-title {
+          font-size: 1.45rem;
+        }
+      }
+    </style>
+
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-5739866R");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Datos estructurados básicos de la organización (SEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Hogar Sagrada Familia",
+        "url": "https://www.hogarsagradafamilia.org",
+        "logo": "https://www.hogarsagradafamilia.org/assets/img/logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Carrera 6 # 45-22",
+          "addressLocality": "Bogotá D.C.",
+          "addressCountry": "CO"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+57-320-829-8546",
+          "contactType": "customer service",
+          "areaServed": "CO",
+          "availableLanguage": ["es"]
+        }
+      }
+    </script>
+  </head>
+
+  <body id="page-top" class="gothicFont">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-5739866R"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+        title="Google Tag Manager"
+      ></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-M0MJPPMPGY"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-M0MJPPMPGY");
+    </script>
+    <!-- End Google Tag (gtag.js) -->
+
+    <!-- Navigation-->
+    <nav
+      class="navbar navbar-expand-lg navbar-light fixed-top navbar-shrink"
+      id="mainNav"
+    >
+      <div class="container px-4 px-lg-5">
+        <a
+          class="navbar-brand"
+          href="index.html"
+          title="Ir a la página de inicio del Hogar Sagrada Familia"
+        >
+          <picture>
+            <source srcset="assets/img/webp/logo.webp" type="image/webp" />
+            <img
+              src="assets/img/logo.png"
+              alt="Logo Hogar Sagrada Familia"
+              class="logo"
+              height="50"
+            />
+          </picture>
+        </a>
+        <button
+          class="navbar-toggler navbar-toggler-right"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarResponsive"
+          aria-controls="navbarResponsive"
+          aria-expanded="false"
+          aria-label="Mostrar u ocultar menú de navegación"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav ms-auto my-2 my-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link link"
+                href="index.html#inicio"
+                title="Ir a la sección Inicio"
+                >INICIO</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link link"
+                href="index.html#somos"
+                title="Ir a la sección Quiénes somos"
+                >QUIÉNES SOMOS</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="servicios.html"
+                title="Ver servicios para personas mayores"
+                >SERVICIOS</a
+              >
+            </li>
+            <li class="nav-item dropdown styleintitucional">
+              <button
+                class="btn dropdown-toggle buttoninstitucional"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+                style="
+                  --bs-btn-padding-y: none;
+                  padding-left: 9px;
+                  font-family: century-gothic;
+                  font-weight: 700;
+                  font-size: 0.9rem;
+                  border: none;
+                "
+                title="Ver información institucional"
+              >
+                INSTITUCIONAL
+              </button>
+              <ul class="dropdown-menu" style="top: 43px">
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="hogar.html"
+                    title="Ver información del Hogar Sagrada Familia"
+                    >Hogar Sagrada Familia</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="institucional.html"
+                    title="Conocer el Instituto de Religiosas de San José de Gerona"
+                    >Instituto de Religiosas de San José de Gerona</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="ideario.html"
+                    title="Ver ideario, misión, visión y valores"
+                    >Ideario, misión, visión, valores</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="assets/pdf/IRSJG-Colombia-Politica-Tratamiento-Datos-Personales-2024.pdf"
+                    target="_blank"
+                    rel="noopener"
+                    title="Ver Política de tratamiento de datos personales (PDF)"
+                    >Política de tratamiento de datos</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="assets/pdf/IRSJG-Colombia-Aviso-Privacidad-2024.pdf"
+                    target="_blank"
+                    rel="noopener"
+                    title="Ver Aviso de privacidad (PDF)"
+                    >Aviso de privacidad</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="ptee.html"
+                    title="Ver Programa de Transparencia y Ética Empresarial"
+                    >PTEE</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="galeria.html"
+                title="Ver galería fotográfica del Hogar Sagrada Familia"
+                >GALERÍA</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                href="contacto.html"
+                title="Ir a la página de contacto"
+                >CONTACTO</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="assets/pdf/Comunicado_proveedores_alimentos.pdf"
+                target="_blank"
+                rel="noopener"
+                title="Ver comunicados para proveedores de alimentos (PDF)"
+                >COMUNICADOS</a
+              >
+            </li>
+            <li class="nav-item margin_left_pse">
+              <a
+                class="nav-link"
+                href="pse.html"
+                style="color: white !important; background: #2b487f !important"
+                title="Ir a la página de pago en línea PSE"
+                >PAGO EN LÍNEA</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sección principal del formulario -->
+    <main class="contact-hero-bg">
+      <div class="container px-3 px-sm-4">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-9 col-xl-8">
+            <div class="contact-card">
+              <div class="contact-card-accent"></div>
+
+              <div class="contact-card-header">
+                <h1 class="contact-card-title">Contacto | Hogar Sagrada Familia</h1>
+                <p class="contact-card-subtitle">
+                  Déjanos tus datos y nos pondremos en contacto contigo lo antes posible.
+                </p>
+                <p class="required-note">* Obligatorio</p>
+              </div>
+
+              <div class="contact-card-body">
+                <!-- Alerta de estado (éxito o error) -->
+                <div
+                  id="formAlert"
+                  class="alert d-none"
+                  role="alert"
+                  aria-live="polite"
+                ></div>
+
+                <form id="contactForm" class="needs-validation" novalidate>
+                  <!-- 1. NOMBRE Y APELLIDOS -->
+                  <div class="mb-4">
+                    <label for="nombre_apellidos" class="form-label form-label-custom">
+                      1. NOMBRE Y APELLIDOS <span class="required-asterisk">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="nombre_apellidos"
+                      name="nombre_apellidos"
+                      placeholder="Escriba su nombre y apellidos"
+                      maxlength="150"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Por favor, ingresa tu nombre y apellidos.
+                    </div>
+                  </div>
+
+                  <!-- 2. CELULAR -->
+                  <div class="mb-4">
+                    <label for="celular" class="form-label form-label-custom">
+                      2. CELULAR <span class="required-asterisk">*</span>
+                    </label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="celular"
+                      name="celular"
+                      placeholder="Ej. 320 829 8546"
+                      pattern="^[0-9+\-\s()]{7,20}$"
+                      maxlength="20"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Por favor, ingresa un número de celular válido (mínimo 7 dígitos).
+                    </div>
+                  </div>
+
+                  <!-- 3. E-MAIL (opcional) -->
+                  <div class="mb-4">
+                    <label for="email" class="form-label form-label-custom">
+                      3. E-MAIL <span class="text-muted fw-normal">(opcional)</span>
+                    </label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      placeholder="correo@ejemplo.com"
+                      maxlength="150"
+                    />
+                    <div class="invalid-feedback">
+                      Si ingresas un correo electrónico, asegúrate de que tenga un formato válido.
+                    </div>
+                  </div>
+
+                  <!-- 4. COMENTARIOS -->
+                  <div class="mb-4">
+                    <label for="comentarios" class="form-label form-label-custom">
+                      4. COMENTARIOS <span class="required-asterisk">*</span>
+                    </label>
+                    <textarea
+                      class="form-control"
+                      id="comentarios"
+                      name="comentarios"
+                      rows="4"
+                      placeholder="Cuéntanos en qué podemos ayudarte"
+                      maxlength="2000"
+                      required
+                    ></textarea>
+                    <div class="invalid-feedback">
+                      Por favor, escribe tus comentarios o consulta.
+                    </div>
+                  </div>
+
+                  <!-- 5. AUTORIZACIÓN PARA EL TRATAMIENTO DE DATOS -->
+                  <div class="mb-4">
+                    <label class="form-label form-label-custom d-block">
+                      5. AUTORIZACIÓN PARA EL TRATAMIENTO DE DATOS
+                      <span class="required-asterisk">*</span>
+                    </label>
+                    <div class="consent-box">
+                      <p class="consent-helper">
+                        La información relativa al tratamiento de los datos se encuentra a tu disposición en la
+                        <a
+                          href="assets/pdf/IRSJG-Colombia-Politica-Tratamiento-Datos-Personales-2024.pdf"
+                          target="_blank"
+                          rel="noopener"
+                        >Política de tratamiento de datos</a>,
+                        a la cual también puedes acceder desde el menú del apartado "Institucional" de la web.
+                      </p>
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          id="autorizacion_tratamiento_datos"
+                          name="autorizacion_tratamiento_datos"
+                          required
+                        />
+                        <label class="form-check-label" for="autorizacion_tratamiento_datos">
+                          Autorizo y legitimo a HOGAR SAGRADA FAMILIA a que trate los datos facilitados a través del presente formulario con la finalidad de gestionar mi mensaje y ponerse en contacto conmigo. La falta de autorización y/o oposición al presente tratamiento imposibilitará el contacto del Centro conmigo.
+                        </label>
+                        <div class="invalid-feedback">
+                          Debes autorizar el tratamiento de datos para poder enviar el formulario.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 6. ACEPTACIÓN DEL AVISO DE PRIVACIDAD -->
+                  <div class="mb-4">
+                    <label class="form-label form-label-custom d-block">
+                      6. ACEPTACIÓN DEL AVISO DE PRIVACIDAD
+                      <span class="required-asterisk">*</span>
+                    </label>
+                    <div class="consent-box">
+                      <p class="consent-helper">
+                        Accede a toda la información relativa al
+                        <a
+                          href="assets/pdf/IRSJG-Colombia-Aviso-Privacidad-2024.pdf"
+                          target="_blank"
+                          rel="noopener"
+                        >Aviso de privacidad</a>
+                        desde este enlace o desde el menú del apartado "Institucional" de la web.
+                      </p>
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          id="aceptacion_aviso_privacidad"
+                          name="aceptacion_aviso_privacidad"
+                          required
+                        />
+                        <label class="form-check-label" for="aceptacion_aviso_privacidad">
+                          Acepto el Aviso de Privacidad reflejado en la web del HOGAR SAGRADA FAMILIA.
+                        </label>
+                        <div class="invalid-feedback">
+                          Debes aceptar el Aviso de Privacidad para continuar.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 7. CONSENTIMIENTO INFORMACIÓN INSTITUCIONAL (opcional) -->
+                  <div class="mb-4">
+                    <label class="form-label form-label-custom d-block">
+                      7. INFORMACIÓN INSTITUCIONAL
+                      <span class="text-muted fw-normal">(opcional)</span>
+                    </label>
+                    <div class="consent-box">
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          id="consentimiento_informacion_institucional"
+                          name="consentimiento_informacion_institucional"
+                        />
+                        <label class="form-check-label" for="consentimiento_informacion_institucional">
+                          Acepto recibir información institucional y novedades.
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Botón de envío -->
+                  <div class="d-grid d-sm-flex justify-content-sm-start pt-2">
+                    <button
+                      type="submit"
+                      id="submitBtn"
+                      class="btn btn-hsf-submit"
+                    >
+                      <span id="submitBtnSpinner" class="spinner-border spinner-border-sm me-2 d-none" role="status" aria-hidden="true"></span>
+                      <span id="submitBtnText">Enviar</span>
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Información de contacto y ubicación -->
+    <section id="contacto">
+      <div
+        class="container page-section"
+        style="padding-bottom: 0; padding-top: 25px;"
+      >
+        <div class="container-contacto">
+          <div class="columna-izquierda">
+            <div class="mapa-responsive">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.7910314980422!2d-74.06584558899795!3d4.631336442234605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a2676f951cf%3A0xa59f490ccd038d20!2sCra.%206%20%2345-22%2C%20Bogot%C3%A1!5e0!3m2!1ses-419!2sco!4v1714364424734!5m2!1ses-419!2sco"
+                width="600"
+                height="450"
+                style="border: 0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa de ubicación del Hogar Sagrada Familia en Bogotá"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="columna-derecha" style="padding-top: 0;">
+            <picture>
+              <source srcset="assets/img/webp/logo.webp" type="image/webp" />
+              <img
+                src="assets/img/logo.png"
+                alt="Logo del Hogar Sagrada Familia"
+                class="logo"
+                style="margin-bottom: 20px;"
+                loading="lazy"
+              />
+            </picture>
+            <br />
+            <p style="font-size: 1rem;">
+              <span style="font-weight: bolder;">PBX:</span> 745 19 19 - 288 31 14
+              <br />
+              <i class="fa fa-phone phone-icon" style="margin-right: 3px;"></i>
+              <a
+                href="tel:3208298546"
+                class="hidden-link"
+                title="Llamar al número celular del Hogar Sagrada Familia"
+                >3208298546</a
+              >
+              <br />
+              <i class="fa fa-envelope envelope-icon" style="margin-right: 3px;"></i>
+              direccion.hogarsfamilia@irsjg.org
+              <br />
+              <i class="fa fa-map-marker map-marker-icon" style="margin-right: 3px;"></i>
+              Carrera 6 # 45-22, Bogotá D.C. – Colombia
+            </p>
+            <br />
+            <div>
+              <a
+                href="https://www.irsjg.org/es"
+                target="_blank"
+                rel="noopener"
+                title="Ir al sitio web del Instituto de Religiosas de San José de Gerona"
+              >
+                <picture>
+                  <source
+                    srcset="assets/img/webp/IRSJG-logo-transparente.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="assets/img/IRSJG-logo-transparente.png"
+                    alt="Logo del Instituto de Religiosas de San José de Gerona"
+                    style="width: 270px;"
+                    loading="lazy"
+                  />
+                </picture>
+              </a>
+
+              <p style="font-size: 1rem;">
+                <br />
+                © Instituto de Religiosas de San José de Gerona 2024
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Icono WhatsApp-->
+    <a
+      href="#"
+      id="whatsapp-link"
+      class="whatsapp"
+      target="_blank"
+      title="Contactar al Hogar Sagrada Familia por WhatsApp"
+      aria-label="Contactar al Hogar Sagrada Familia por WhatsApp"
+    >
+      <i class="fa fa-whatsapp whatsapp-icon" aria-hidden="true"></i>
+      <span class="visually-hidden">Escríbenos por WhatsApp</span>
+    </a>
+
+    <!-- Bootstrap core JS-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
+    <!-- Core theme JS minificado -->
+    <script src="js/scripts.min.js" defer></script>
+
+    <!-- Lógica de envío del formulario a Power Automate -->
+    <script>
+      (function () {
+        const POWER_AUTOMATE_URL =
+          "https://defaulteb228d3901ca428d9b5121509c5333.26.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/23/workflows/5e52c097384749cfa1aad20f995778a7/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=1RybcG1s0rtEhlmDcZrWdT47B-gXv2xvrqJn39pIE94";
+
+        const form = document.getElementById("contactForm");
+        const alertBox = document.getElementById("formAlert");
+        const submitBtn = document.getElementById("submitBtn");
+        const submitBtnSpinner = document.getElementById("submitBtnSpinner");
+        const submitBtnText = document.getElementById("submitBtnText");
+
+        function showAlert(type, message) {
+          alertBox.className = "alert alert-" + type;
+          alertBox.textContent = message;
+          alertBox.classList.remove("d-none");
+          alertBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+
+        function setLoading(isLoading) {
+          submitBtn.disabled = isLoading;
+          if (isLoading) {
+            submitBtnSpinner.classList.remove("d-none");
+            submitBtnText.textContent = "Enviando...";
+          } else {
+            submitBtnSpinner.classList.add("d-none");
+            submitBtnText.textContent = "Enviar";
+          }
+        }
+
+        form.addEventListener("submit", async function (event) {
+          event.preventDefault();
+          event.stopPropagation();
+
+          alertBox.classList.add("d-none");
+
+          // Limpiar espacios en campos de texto antes de validar
+          const nombreInput = document.getElementById("nombre_apellidos");
+          const celularInput = document.getElementById("celular");
+          const emailInput = document.getElementById("email");
+          const comentariosInput = document.getElementById("comentarios");
+
+          nombreInput.value = nombreInput.value.trim();
+          celularInput.value = celularInput.value.trim();
+          emailInput.value = emailInput.value.trim();
+          comentariosInput.value = comentariosInput.value.trim();
+
+          if (!form.checkValidity()) {
+            form.classList.add("was-validated");
+            const firstInvalid = form.querySelector(":invalid");
+            if (firstInvalid) {
+              firstInvalid.focus();
+            }
+            return;
+          }
+
+          const payload = {
+            nombre_apellidos: nombreInput.value,
+            celular: celularInput.value,
+            email: emailInput.value,
+            comentarios: comentariosInput.value,
+            autorizacion_tratamiento_datos: document.getElementById(
+              "autorizacion_tratamiento_datos"
+            ).checked,
+            aceptacion_aviso_privacidad: document.getElementById(
+              "aceptacion_aviso_privacidad"
+            ).checked,
+            consentimiento_informacion_institucional: document.getElementById(
+              "consentimiento_informacion_institucional"
+            ).checked,
+          };
+
+          setLoading(true);
+
+          try {
+            const response = await fetch(POWER_AUTOMATE_URL, {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify(payload),
+            });
+
+            if (!response.ok) {
+              throw new Error("Error HTTP " + response.status);
+            }
+
+            form.reset();
+            form.classList.remove("was-validated");
+            showAlert(
+              "success",
+              "¡Gracias por contactarnos! Tu mensaje ha sido enviado correctamente y nos pondremos en contacto contigo lo antes posible."
+            );
+          } catch (error) {
+            console.error("Error al enviar el formulario:", error);
+            showAlert(
+              "danger",
+              "No fue posible enviar tu mensaje en este momento. Por favor, inténtalo nuevamente o contáctanos por WhatsApp o teléfono."
+            );
+          } finally {
+            setLoading(false);
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

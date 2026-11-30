@@ -26,6 +26,7 @@ module.exports = function renderHtml() {
         { origen: "../src/pages/hogar.html", destino: "../dist/hogar.html" },
         { origen: "../src/pages/ideario.html", destino: "../dist/ideario.html" },
         { origen: "../src/pages/contacto.html", destino: "../dist/contacto.html" },
+        { origen: "../src/pages/contacto2.html", destino: "../dist/contacto2.html" },
         { origen: "../src/pages/ptee.html", destino: "../dist/ptee.html" },
         { origen: "../src/pages/pse.html", destino: "../dist/pse.html" },
         { origen: "../src/pages/servicios.html", destino: "../dist/servicios.html" }
